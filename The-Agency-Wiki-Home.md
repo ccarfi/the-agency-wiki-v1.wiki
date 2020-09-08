@@ -27,6 +27,6 @@ description
 
 | Type  | header 2  | header 3  | header 4  | header 5  |
 |---|---|---|---|---|
-| ![](http://galeriemyrtis.net/wp-content/uploads/2020/03/adobe-acrobat-icon-png-file-pdf-icon.jpg)  | row 1  |   |   |   |
+|   | row 1  |   |   |   |
 |   |   |   | row 2  |   |
 |   |   |   |   | row 3  |
