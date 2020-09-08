@@ -1,1 +1,1 @@
-[Infographic](https://github.com/ccarfi/the-agency-wiki-v1/files/5190275/WL_eComm.pdf)
+[Click here to download the infographic](https://github.com/ccarfi/the-agency-wiki-v1/files/5190275/WL_eComm.pdf)
