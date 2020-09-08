@@ -25,8 +25,8 @@ description
 * item
 * item
 
-| header 1  | header 2  | header 3  | header 4  | header 5  |
+| Type  | header 2  | header 3  | header 4  | header 5  |
 |---|---|---|---|---|
-|   | row 1  |   |   |   |
+| ![](http://galeriemyrtis.net/wp-content/uploads/2020/03/adobe-acrobat-icon-png-file-pdf-icon.jpg)  | row 1  |   |   |   |
 |   |   |   | row 2  |   |
 |   |   |   |   | row 3  |
