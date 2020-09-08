@@ -2,13 +2,10 @@
 
 The agency wiki is (description)
 
-| Selling tools | Lead gen resources |
-|---|---|
-| selling tool one
-selling tool two  | lead gen tool one |
-| selling tool two  | lead gen tool two |
-| selling tool three  | lead gen tool three |
-|   | lead gen tool four |
+| Selling tools | | Lead gen resources |
+|---| |---|
+| selling tool one | | lead gen tool one |
+
 
 
 ## Selling tools
