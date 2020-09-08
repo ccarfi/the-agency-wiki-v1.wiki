@@ -2,6 +2,9 @@
 
 The agency wiki is (description)
 
+| Selling tools | Lead gen resources |
+-----------
+| | |
 
 ## Selling tools
 description
