@@ -25,4 +25,8 @@ description
 * item
 * item
 
-
+| header 1  | header 2  | header 3  | header 4  | header 5  |
+|---|---|---|---|---|
+|   | row 1  |   |   |   |
+|   |   |   | row 2  |   |
+|   |   |   |   | row 3  |
