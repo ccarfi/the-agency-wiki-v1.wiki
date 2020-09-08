@@ -1,1 +1,1 @@
-The Agency Wiki is sponsored by [Duda.](www.duda.co)
+The Agency Wiki is sponsored by [Duda.](https://www.duda.co)
